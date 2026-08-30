@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
+
 <head>
+  <script>
+    document.documentElement.classList.remove('no-js');
+  </script>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>IEEE SLRTCE | Dark Purple Theme</title>
   <meta content="Website of IEEE SLRTCE" name="description">
   <meta content="IEEE" name="keywords">
+  <meta name="theme-color" content="#4b1fa8">
 
   <!-- Favicon -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -13,8 +18,10 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
   <!-- Icons -->
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
@@ -29,7 +36,6 @@
   <header id="header">
     <div class="container">
       <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="IEEE SLRTCE Logo"></a>
-      <div class="mobile-menu-btn"><i class="bi bi-list"></i></div>
       <nav>
         <ul class="nav-menu">
           <li><a href="index.html">Home</a></li>
@@ -41,108 +47,136 @@
         </ul>
       </nav>
       <a href="#about" class="btn btn-primary">Get Started</a>
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation"><i class="bi bi-list"
+          aria-hidden="true"></i></button>
     </div>
   </header>
-
-  <!-- Team Section -->
+  <!-- Team Section: staggered poster tiles, one accent colour per card -->
   <section id="team" class="team">
+    <div class="deco" aria-hidden="true">
+      <span class="shape tm-ring"></span>
+      <span class="shape tm-tri"></span>
+      <span class="shape tm-bar"></span>
+    </div>
     <div class="container">
       <div class="section-title reveal">
+        <p class="kicker">Check our Team</p>
         <h2>Team</h2>
-        <p>Check our Team</p>
+        <span class="title-shape ts-arch" aria-hidden="true"></span>
       </div>
       <div class="team-grid reveal">
         <!-- Team Member 1 -->
-        <div class="team-card">
-          <img src="assets/new-team/dummyProfile.jpg" alt="Aditi Chine" class="team-bg">
+        <article class="team-card">
+          <figure class="team-photo">
+            <span class="duo">
+              <img src="assets/new-team/dummyProfile.jpg" alt="Aditi Chine" class="team-bg">
+            </span>
+          </figure>
           <div class="team-info">
             <div class="team-name-row">
               <h4>Kuldeep Thakur</h4>
-              <i class="bi bi-bookmark"></i>
+              <i class="bi bi-bookmark" aria-hidden="true"></i>
             </div>
             <p>Chairman</p>
             <div class="team-action">
               <div class="team-stats">
-                <a href="#"><i class="bi bi-instagram"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
               </div>
-              <button class="follow-btn">Follow +</button>
+              <button class="follow-btn" type="button">Follow +</button>
             </div>
           </div>
-        </div>
+        </article>
         <!-- Team Member 2 -->
-        <div class="team-card">
-          <img src="assets/new-team/dummyProfile.jpg" alt="Ayush Pandey" class="team-bg">
+        <article class="team-card">
+          <figure class="team-photo">
+            <span class="duo">
+              <img src="assets/new-team/dummyProfile.jpg" alt="Ayush Pandey" class="team-bg">
+            </span>
+          </figure>
           <div class="team-info">
             <div class="team-name-row">
               <h4>Siddarth Singh</h4>
-              <i class="bi bi-bookmark"></i>
+              <i class="bi bi-bookmark" aria-hidden="true"></i>
             </div>
             <p>Vice Chairman</p>
             <div class="team-action">
               <div class="team-stats">
-                <a href="#"><i class="bi bi-instagram"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
               </div>
-              <button class="follow-btn">Follow +</button>
+              <button class="follow-btn" type="button">Follow +</button>
             </div>
           </div>
-        </div>
+        </article>
         <!-- Team Member 3 -->
-        <div class="team-card">
-          <img src="assets/new-team/dummyProfile.jpg" alt="Shivani Ram" class="team-bg">
+        <article class="team-card">
+          <figure class="team-photo">
+            <span class="duo">
+              <img src="assets/new-team/dummyProfile.jpg" alt="Shivani Ram" class="team-bg">
+            </span>
+          </figure>
           <div class="team-info">
             <div class="team-name-row">
               <h4>Niharika Bhagwat</h4>
-              <i class="bi bi-bookmark"></i>
+              <i class="bi bi-bookmark" aria-hidden="true"></i>
             </div>
             <p>Secretary</p>
             <div class="team-action">
               <div class="team-stats">
-                <a href="#"><i class="bi bi-instagram"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
               </div>
-              <button class="follow-btn">Follow +</button>
+              <button class="follow-btn" type="button">Follow +</button>
             </div>
           </div>
-        </div>
-        
+        </article>
+
         <!-- Team Member 4 -->
-        <div class="team-card">
-          <img src="assets/new-team/dummyProfile.jpg" alt="Avneesh Pagare" class="team-bg">
+        <article class="team-card">
+          <figure class="team-photo">
+            <span class="duo">
+              <img src="assets/new-team/dummyProfile.jpg" alt="Avneesh Pagare" class="team-bg">
+            </span>
+          </figure>
           <div class="team-info">
             <div class="team-name-row">
               <h4>Heetal Borkar</h4>
-              <i class="bi bi-bookmark"></i>
+              <i class="bi bi-bookmark" aria-hidden="true"></i>
             </div>
             <p>Treasurer</p>
             <div class="team-action">
               <div class="team-stats">
-                <a href="#"><i class="bi bi-instagram"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
               </div>
-              <button class="follow-btn">Follow +</button>
+              <button class="follow-btn" type="button">Follow +</button>
             </div>
           </div>
-        </div>
+        </article>
+
       </div>
     </div>
   </section>
-
   <!-- Footer -->
   <footer id="contact">
+    <div class="deco" aria-hidden="true">
+      <span class="shape f-circle"></span>
+      <span class="shape f-tri"></span>
+    </div>
     <div class="container">
       <div class="footer-grid reveal">
         <div class="footer-col">
           <h4>IEEE SLRTCE</h4>
           <p>Shree L.R. Tiwari Educational Campus,<br>
-             Mira Road–East, Thane-401 107.</p>
+            Mira Road–East, Thane-401 107.</p>
           <p><strong>Phone no:</strong> 7715083090<br>
-             <strong>Email:</strong> </p>
+            <strong>Email:</strong>
+          </p>
           <div class="social-links">
-            <a href="#"><i class="bx bxl-instagram"></i></a>
-            <a href="#"><i class="bi bi-youtube"></i></a>
-            <a href="#"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
           </div>
         </div>
         <div class="footer-col">
@@ -150,7 +184,8 @@
           <p>Stay updated with the latest news and events.</p>
           <form action="" method="post">
             <div class="form-group">
-              <input type="email" name="email" placeholder="Enter your email" class="form-control" required>
+              <input type="email" name="email" placeholder="Enter your email" aria-label="Enter your email"
+                class="form-control" required>
             </div>
             <button type="submit" class="btn btn-primary">Subscribe</button>
           </form>
@@ -158,15 +193,19 @@
         <div class="footer-col">
           <h4>Contact Us</h4>
           <form action="" method="post">
-            <div class="form-group" style="display: flex; gap: 10px;">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            <div class="form-group form-row">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" aria-label="Your Name"
+                required>
+              <input type="email" name="email" class="form-control" placeholder="Your Email" aria-label="Your Email"
+                required>
             </div>
             <div class="form-group">
-              <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+              <input type="text" name="subject" class="form-control" placeholder="Subject" aria-label="Subject"
+                required>
             </div>
             <div class="form-group">
-              <textarea name="message" class="form-control" rows="4" placeholder="Message" required></textarea>
+              <textarea name="message" class="form-control" rows="4" placeholder="Message"
+                aria-label="Message" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
           </form>
@@ -181,5 +220,8 @@
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
+
+
 </body>
+
 </html>

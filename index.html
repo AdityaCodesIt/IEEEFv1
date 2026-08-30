@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 
 <head>
+  <script>
+    document.documentElement.classList.remove('no-js');
+  </script>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>IEEE SLRTCE</title>
   <meta content="Website of IEEE SLRTCE" name="description">
   <meta content="IEEE" name="keywords">
+  <meta name="theme-color" content="#4b1fa8">
 
   <!-- Favicon -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap"
     rel="stylesheet">
 
   <!-- Icons -->
@@ -28,11 +32,10 @@
 </head>
 
 <body>
-  <!-- Header -->
+  <!-- Header: logo block / nav rail / hard-edged CTA -->
   <header id="header">
     <div class="container">
       <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="IEEE SLRTCE Logo"></a>
-      <div class="mobile-menu-btn"><i class="bi bi-list"></i></div>
       <nav>
         <ul class="nav-menu">
           <li><a href="#hero" class="active">Home</a></li>
@@ -44,34 +47,52 @@
         </ul>
       </nav>
       <a href="#about" class="btn btn-primary">Get Started</a>
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation"><i class="bi bi-list"
+          aria-hidden="true"></i></button>
     </div>
   </header>
-
-  <!-- Hero Section -->
+  <!-- Hero Section: headline lock-up left, geometric photo composition right -->
   <section id="hero" class="hero">
-    <div class="hero-bg">
-      <img src="assets/img/new_team/About1-min.JPG1" alt="Background">
+    <div class="deco" aria-hidden="true">
+      <span class="shape h-ring"></span>
+      <span class="shape h-checker"></span>
     </div>
-    <div class="container">
-      <div class="hero-content">
-        <h1>Welcome to <br><span style="white-space: nowrap;">IEEE SLRTCE 26-27.</span></h1>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <h1>Welcome to <br><span>IEEE SLRTCE 26-27.</span></h1>
         <p>Make It Happen.</p>
       </div>
+      <figure class="hero-figure reveal">
+        <span class="s-circle-lg" aria-hidden="true"></span>
+        <span class="s-tri-lg" aria-hidden="true"></span>
+        <div class="hero-bg">
+          <img src="assets/img/new_team/About1-min1.JPG" alt="Background">
+        </div>
+        <span class="s-bar" aria-hidden="true"></span>
+        <span class="s-dots" aria-hidden="true"></span>
+      </figure>
     </div>
   </section>
 
-  <!-- About Section -->
+  <!-- About Section: arch-framed photo overlapped by an off-grid text block -->
   <section id="about" class="about">
+    <div class="deco" aria-hidden="true">
+      <span class="shape a-arc"></span>
+      <span class="shape a-stripe"></span>
+    </div>
     <div class="container">
       <div class="section-title reveal">
+        <p class="kicker">About IEEE SLRTCE</p>
         <h2>About Us</h2>
-        <p>About IEEE SLRTCE</p>
+        <span class="title-shape ts-circle" aria-hidden="true"></span>
       </div>
       <div class="about-grid reveal">
-        <div class="about-img glass-card">
-          <img src="assets/img/new_team/placeholderAbout.jpg" alt="About IEEE SLRTCE">
-        </div>
-        <div class="about-content">
+        <figure class="about-figure">
+          <div class="about-img duo glass-card">
+            <img src="assets/img/new_team/placeholderAbout.jpg" alt="About IEEE SLRTCE">
+          </div>
+        </figure>
+        <div class="about-content block">
           <p>Established in 2026–2027, the IEEE Student Chapter at Shree L.R. Tiwari College of Engineering (SLRTCE),
             Mira Road–East, Thane, is a student-driven professional body operating under the guidance of the Department
             of Computer Engineering. The chapter aims to cultivate a culture of technological innovation, research, and
@@ -87,49 +108,67 @@
       </div>
     </div>
   </section>
-
-  <!-- Events Section -->
+  <!-- Events Section: angled purple band, two offset poster cards -->
   <section id="events" class="events">
+    <div class="deco" aria-hidden="true">
+      <span class="shape e-circle"></span>
+      <span class="shape e-tri"></span>
+    </div>
     <div class="container">
       <div class="section-title reveal">
+        <p class="kicker">Explore Our Events</p>
         <h2>Events</h2>
-        <p>Explore Our Events</p>
+        <span class="title-shape ts-tri" aria-hidden="true"></span>
       </div>
 
-      <!-- Upcoming Events -->
-      <div class="events-category reveal">
-        <h3 class="category-title">Upcoming Events</h3>
-        <div class="coming-soon-container" style="text-align: center; padding: 30px 0;">
-          <h4 style="color: var(--text-gray); font-size: 1.5rem; font-weight: 500;">Stay tuned for new events!</h4>
-        </div>
-      </div>
+      <div class="events-grid">
+        <!-- Upcoming Events -->
+        <article class="events-category block block--mustard reveal">
+          <span class="card-mark" aria-hidden="true"></span>
+          <h3 class="category-title">Upcoming Events</h3>
+          <div class="coming-soon-container">
+            <h4>Stay tuned for new events!</h4>
+          </div>
+        </article>
 
-      <!-- Past Events -->
-      <div class="events-category reveal" style="margin-top: 50px;">
-        <h3 class="category-title">Past Events</h3>
-        <div class="coming-soon-container" style="text-align: center; padding: 30px 0;">
-          <h4 style="color: var(--text-gray); font-size: 1.5rem; font-weight: 500;">Check back later for past events
-            archive.</h4>
-        </div>
+        <!-- Past Events -->
+        <article class="events-category block block--outline reveal">
+          <span class="card-mark" aria-hidden="true"></span>
+          <h3 class="category-title">Past Events</h3>
+          <div class="coming-soon-container">
+            <h4>Check back later for past events archive.</h4>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Workshops Section -->
+  <!-- Workshops Section: full-width ink panel with concentric mark -->
   <section id="workshops" class="workshops">
+    <div class="deco" aria-hidden="true">
+      <span class="shape w-boom"></span>
+    </div>
     <div class="container">
       <div class="section-title reveal">
+        <p class="kicker">Check our Workshops</p>
         <h2>Workshops</h2>
-        <p>Check our Workshops</p>
+        <span class="title-shape ts-diamond" aria-hidden="true"></span>
       </div>
-      <div class="coming-soon-container" style="text-align: center; padding: 50px 0;">
-        <h3 style="color: #fff; font-size: 2rem; font-weight: 500;">Coming Soon...</h3>
+      <div class="workshops-panel reveal">
+        <span class="panel-slice" aria-hidden="true"></span>
+        <div class="coming-soon-container">
+          <h3>Coming Soon...</h3>
+        </div>
+        <span class="panel-mark" aria-hidden="true"></span>
       </div>
     </div>
   </section>
-
-  <!-- Testimonials Section -->
+  <!-- Testimonials Section: split poster panel, duotone portrait + quote -->
   <section class="testimonials">
+    <div class="deco" aria-hidden="true">
+      <span class="shape t-square"></span>
+      <span class="shape t-dots"></span>
+    </div>
     <div class="container">
       <div class="modern-slider reveal" id="testimonialSlider">
         <div class="slider-wrapper">
@@ -137,14 +176,16 @@
           <div class="slider-item active">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-1.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> As a mentor, it's incredibly rewarding to
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> As a mentor, it's incredibly rewarding to
                 watch my team members grow and develop professionally. I strive to create an environment that fosters
-                creativity, curiosity, and a passion for learning. <i class="bx bxs-quote-alt-right"></i></p>
+                creativity, curiosity, and a passion for learning. <i class="bx bxs-quote-alt-right" aria-hidden="true"></i></p>
               <h4 class="quote-author">- Dr. Bhushankumar Pitambar Nemade</h4>
               <span class="quote-role">Branch Counselor</span>
             </div>
@@ -153,15 +194,17 @@
           <div class="slider-item">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-2.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> Collaboration is key to the success of any
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> Collaboration is key to the success of any
                 project, and my team works seamlessly together to achieve our goals. Each member brings their unique
                 skills and perspectives to the table, and together, we are greater than the sum of our parts. <i
-                  class="bx bxs-quote-alt-right"></i></p>
+                  class="bx bxs-quote-alt-right" aria-hidden="true"></i></p>
               <h4 class="quote-author">- Shraddha Sharma</h4>
               <span class="quote-role">Co-Branch Counselor</span>
             </div>
@@ -170,14 +213,16 @@
           <div class="slider-item">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-3.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> I firmly believe that the success of our team
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> I firmly believe that the success of our team
                 is a direct result of the supportive culture we have built. We encourage each other to take risks, learn
-                from our mistakes, and never stop pushing ourselves to be better. <i class="bx bxs-quote-alt-right"></i>
+                from our mistakes, and never stop pushing ourselves to be better. <i class="bx bxs-quote-alt-right" aria-hidden="true"></i>
               </p>
               <h4 class="quote-author">- Manasi Churi</h4>
               <span class="quote-role">Industry / Research Advisor</span>
@@ -187,14 +232,16 @@
           <div class="slider-item">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-4.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> Technology and innovation are the driving
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> Technology and innovation are the driving
                 forces of our future. Our team constantly explores new technical horizons to keep our organization at
-                the forefront. <i class="bx bxs-quote-alt-right"></i></p>
+                the forefront. <i class="bx bxs-quote-alt-right" aria-hidden="true"></i></p>
               <h4 class="quote-author">- Harsha Sachin Dave</h4>
               <span class="quote-role">Technical Advisor</span>
             </div>
@@ -203,14 +250,16 @@
           <div class="slider-item">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-5.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> Empowering women in engineering is not just a
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> Empowering women in engineering is not just a
                 goal, it's a necessity. We strive to provide equal opportunities and a nurturing platform for everyone.
-                <i class="bx bxs-quote-alt-right"></i></p>
+                <i class="bx bxs-quote-alt-right" aria-hidden="true"></i></p>
               <h4 class="quote-author">- Vaishali Salvi</h4>
               <span class="quote-role">WIE Faculty Advisor</span>
             </div>
@@ -219,33 +268,40 @@
           <div class="slider-item">
             <div class="slide-left" style="background-image: url('assets/img/testimonials/testimonials-1.jpg');">
               <div class="slide-nav">
-                <button class="slider-btn prev-btn"><i class="bx bx-chevron-left"></i></button>
-                <button class="slider-btn next-btn"><i class="bx bx-chevron-right"></i></button>
+                <button class="slider-btn prev-btn" type="button" aria-label="Previous testimonial"><i
+                    class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                <button class="slider-btn next-btn" type="button" aria-label="Next testimonial"><i
+                    class="bx bx-chevron-right" aria-hidden="true"></i></button>
               </div>
             </div>
             <div class="slide-right">
-              <p class="quote-text"><i class="bx bxs-quote-alt-left"></i> Financial integrity and transparent audits are
+              <p class="quote-text"><i class="bx bxs-quote-alt-left" aria-hidden="true"></i> Financial integrity and transparent audits are
                 the backbone of any successful organization, ensuring sustainability and growth for our initiatives. <i
-                  class="bx bxs-quote-alt-right"></i></p>
+                  class="bx bxs-quote-alt-right" aria-hidden="true"></i></p>
               <h4 class="quote-author">- Aakash Mansaram Gojare</h4>
-              <span class="quote-role">Finance & Audit Advisor</span>
+              <span class="quote-role">Finance &amp; Audit Advisor</span>
             </div>
           </div>
+
+
         </div>
       </div>
       <div class="slider-dots">
-        <button class="slider-dot active" data-slide="0"></button>
-        <button class="slider-dot" data-slide="1"></button>
-        <button class="slider-dot" data-slide="2"></button>
-        <button class="slider-dot" data-slide="3"></button>
-        <button class="slider-dot" data-slide="4"></button>
-        <button class="slider-dot" data-slide="5"></button>
+        <button class="slider-dot active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+        <button class="slider-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+        <button class="slider-dot" type="button" data-slide="2" aria-label="Show testimonial 3"></button>
+        <button class="slider-dot" type="button" data-slide="3" aria-label="Show testimonial 4"></button>
+        <button class="slider-dot" type="button" data-slide="4" aria-label="Show testimonial 5"></button>
+        <button class="slider-dot" type="button" data-slide="5" aria-label="Show testimonial 6"></button>
       </div>
     </div>
   </section>
-
-  <!-- Footer -->
+  <!-- Footer: ink slab, tri-colour rule, three asymmetric columns -->
   <footer id="contact">
+    <div class="deco" aria-hidden="true">
+      <span class="shape f-circle"></span>
+      <span class="shape f-tri"></span>
+    </div>
     <div class="container">
       <div class="footer-grid reveal">
         <div class="footer-col">
@@ -256,9 +312,9 @@
             <strong>Email:</strong>
           </p>
           <div class="social-links">
-            <a href="#"><i class="bx bxl-instagram"></i></a>
-            <a href="#"><i class="bi bi-youtube"></i></a>
-            <a href="#"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
           </div>
         </div>
         <div class="footer-col">
@@ -266,7 +322,8 @@
           <p>Stay updated with the latest news and events.</p>
           <form action="" method="post">
             <div class="form-group">
-              <input type="email" name="email" placeholder="Enter your email" class="form-control" required>
+              <input type="email" name="email" placeholder="Enter your email" aria-label="Enter your email"
+                class="form-control" required>
             </div>
             <button type="submit" class="btn btn-primary">Subscribe</button>
           </form>
@@ -274,15 +331,19 @@
         <div class="footer-col">
           <h4>Contact Us</h4>
           <form action="" method="post">
-            <div class="form-group" style="display: flex; gap: 10px;">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            <div class="form-group form-row">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" aria-label="Your Name"
+                required>
+              <input type="email" name="email" class="form-control" placeholder="Your Email" aria-label="Your Email"
+                required>
             </div>
             <div class="form-group">
-              <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+              <input type="text" name="subject" class="form-control" placeholder="Subject" aria-label="Subject"
+                required>
             </div>
             <div class="form-group">
-              <textarea name="message" class="form-control" rows="4" placeholder="Message" required></textarea>
+              <textarea name="message" class="form-control" rows="4" placeholder="Message"
+                aria-label="Message" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
           </form>
@@ -297,6 +358,10 @@
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
+
+
+
+
 </body>
 
 </html>
